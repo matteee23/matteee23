@@ -23,7 +23,7 @@ Master's Student in Computer Science, focusing on Applied Artificial Intelligenc
 ### 🚀 Important Projects
 * **Bachelor's Thesis: Multimodal Fake News Detection** - Multimodal framework using VLMs to detect fake news, compared with the [THEMIS model](https://github.com/demon-prin/Themis-SEMEVAL-public) (*repository private: available upon request*).
 * **[HermeSys](https://github.com/theMarck/HermeSys)** - Edge-to-Cloud architecture for distributed data services, built with my team during the Cloud-Edge-IoT Open-Source Hackathon (*3rd place, track COP-PILOT*).
-* **[TUIDE: Linguistic Code-Switching & Sentiment Analysis](https://github.com/matteee23/TUIDE_Linguistic_Code_Switching_and_Sentiment_Analysis)** - NLP analysis of the multilingual identity of the K-pop novel group TUIDE (*personal project*).
+* **[TUIDE: Linguistic Code-Switching & Sentiment Analysis](https://github.com/matteee23/TUIDE_Linguistic_Code_Switching_and_Sentiment_Analysis)** - NLP analysis of the multilingual identity of the K-pop group TUIDE (*personal project*).
   
 ---
 ### 👤 Contacts
