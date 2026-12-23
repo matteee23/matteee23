@@ -3,17 +3,8 @@
 <h1 align="center">Beni Beniu, I'm Matteo 👋</h1>
 
 ## About Me
-Computer Science Master's Student who likes building Machine Learning and Deep Learning projects that apply Informatics to the fields I'm passionate about, especially Fashion and Music. I enjoy exploring, experimenting and creating multimodal systems that combine images and text to understand trends, identities and behaviours.
+Master's Student in Computer Science, focusing on Applied Artificial Intelligence and multimodal systems. I enjoy exploring the intersection of AI, fashion and music, while remaining open to creative and interdisciplinary opportunities beyond traditional computer science.
 
----
-## Current Focus
-
-* Multimodal AI (CLIP, BLIP, VLMs, generative AIs and more...);
-* Fashion AI: retrieval, similarity search, outfit compatibility;
-* Machine and Deep Learning projects;
-* Improving my online presence for future collaborations, projects and ambitions;
-* Preparing the foundations for my Master's Thesis in AI.
-  
 ---
 ## 🛠️ Tech Stack
 <p>
@@ -32,12 +23,13 @@ Computer Science Master's Student who likes building Machine Learning and Deep L
 ### 🚀 Important Projects
 * **Bachelor's Thesis: Multimodal Fake News Detection** - Multimodal framework using VLMs to detect fake news, compared with the [THEMIS model](https://github.com/demon-prin/Themis-SEMEVAL-public) (*repository private: available upon request*).
 * **[HermeSys](https://github.com/theMarck/HermeSys)** - Edge-to-Cloud architecture for distributed data services, built with my team during the Cloud-Edge-IoT Open-Source Hackathon (*3rd place, track COP-PILOT*).
-* **[TUIDE: Linguistic Code Switching & Sentiment Analysis](https://github.com/matteee23/TUIDE_Linguistic_Code_Switching_and_Sentiment_Analysis)** - NLP analysis of the multilingual identity of the K-pop novel group TUIDE (*personal project*).
+* **[TUIDE: Linguistic Code-Switching & Sentiment Analysis](https://github.com/matteee23/TUIDE_Linguistic_Code_Switching_and_Sentiment_Analysis)** - NLP analysis of the multilingual identity of the K-pop novel group TUIDE (*personal project*).
   
 ---
 ### 👤 Contacts
+* Portfolio: https://matteee23.github.io/
 * LinkedIn: https://www.linkedin.com/in/matteo-atzeni-657431433/
 * Email: atzenimatteo728@gmail.com
   
 ---
-> “The Analytical Engine has no pretensions whatever to originate anything. It can do whatever we know how to order it to perform.” - Ada Lovelace (1843)
+> “Remember the magic inside you.” - Minju, ILLIT
